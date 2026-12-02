@@ -16,7 +16,7 @@ O desafio sugere **duas VMs no VirtualBox** (Kali + Metasploitable 2) em rede *h
 | Web (login) | 5000 | Flask (DVWA-like) | `admin:password` |
 | SMB | 445/139 | Samba (SMBv1) | `svc_scada:P@ssw0rd` |
 
-## 🛠️ Setup canônico (VirtualBox)
+##Setup canônico (VirtualBox)
 
 1. Crie uma rede **host-only** (`192.168.56.0/24`, DHCP a gosto).
 2. Importe **Kali Linux** (atacante) e **Metasploitable 2** (alvo). DVWA no nível *Low*.
