@@ -1,0 +1,9 @@
+admin
+administrator
+root
+msfadmin
+user
+service
+operator
+gbarbosa
+backup

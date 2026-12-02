@@ -1,0 +1,50 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-02 18:48 -03
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000038s latency).
+
+PORT     STATE SERVICE     VERSION
+21/tcp   open  ftp         vsftpd 3.0.5
+139/tcp  open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: PLANTA)
+445/tcp  open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: PLANTA)
+5000/tcp open  upnp?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5000-TCP:V=7.94SVN%I=7%D=12/2%Time=6B109235%P=x86_64-pc-linux-gnu%r
+SF:(GetRequest,E2,"HTTP/1\.1\x20200\x20OK\r\nServer:\x20Werkzeug/3\.1\.9\x
+SF:20Python/3\.13\.18\r\nDate:\x20Wed,\x2002\x20Dec\x202026\x2021:48:37\x2
+SF:0GMT\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nContent-Length:
+SF:\x2052\r\nConnection:\x20close\r\n\r\n<form\x20action=\"/login\"\x20met
+SF:hod=\"POST\">user/pass</form>")%r(RTSPRequest,238,"HTTP/1\.1\x20400\x20
+SF:Bad\x20request\x20version\x20\('RTSP/1\.0'\)\r\nServer:\x20Werkzeug/3\.
+SF:1\.9\x20Python/3\.13\.18\r\nDate:\x20Wed,\x2002\x20Dec\x202026\x2021:48
+SF::37\x20GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/html;charse
+SF:t=utf-8\r\nContent-Length:\x20364\r\n\r\n<!DOCTYPE\x20HTML>\n<html\x20l
+SF:ang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x20\x20\x20<m
+SF:eta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<title>Error
+SF:\x20response</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\x20<body>\n
+SF:\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20<p>Error\x20code:\x20400</p>\n\x20\x20\x20\x20\x20
+SF:\x20\x20\x20<p>Message:\x20Bad\x20request\x20version\x20\('RTSP/1\.0'\)
+SF:\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explanation
+SF::\x20400\x20-\x20Bad\x20request\x20syntax\x20or\x20unsupported\x20metho
+SF:d\.</p>\n\x20\x20\x20\x20</body>\n</html>\n")%r(HTTPOptions,C8,"HTTP/1\
+SF:.1\x20200\x20OK\r\nServer:\x20Werkzeug/3\.1\.9\x20Python/3\.13\.18\r\nD
+SF:ate:\x20Wed,\x2002\x20Dec\x202026\x2021:48:52\x20GMT\r\nContent-Type:\x
+SF:20text/html;\x20charset=utf-8\r\nAllow:\x20GET,\x20HEAD,\x20OPTIONS\r\n
+SF:Content-Length:\x200\r\nConnection:\x20close\r\n\r\n")%r(Help,22E,"HTTP
+SF:/1\.1\x20400\x20Bad\x20request\x20syntax\x20\('HELP'\)\r\nServer:\x20We
+SF:rkzeug/3\.1\.9\x20Python/3\.13\.18\r\nDate:\x20Wed,\x2002\x20Dec\x20202
+SF:6\x2021:49:02\x20GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/h
+SF:tml;charset=utf-8\r\nContent-Length:\x20359\r\n\r\n<!DOCTYPE\x20HTML>\n
+SF:<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x20
+SF:\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<t
+SF:itle>Error\x20response</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\x
+SF:20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n\
+SF:x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20400</p>\n\x20\x20\x
+SF:20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20request\x20syntax\x20\('HEL
+SF:P'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explana
+SF:tion:\x20400\x20-\x20Bad\x20request\x20syntax\x20or\x20unsupported\x20m
+SF:ethod\.</p>\n\x20\x20\x20\x20</body>\n</html>\n");
+Service Info: Host: HMI-SRV; OS: Unix
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 92.39 seconds

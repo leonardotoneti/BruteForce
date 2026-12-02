@@ -1,0 +1,6 @@
+=== Enumeracao via rpcclient (sessao nula) ===
+user:[svc_scada] rid:[0x3e8]
+user:[eng_backup] rid:[0x3ea]
+user:[hmi_operator] rid:[0x3e9]
+user:[msfadmin] rid:[0x3eb]
+=== Enumeracao via nmap smb-enum-users ===

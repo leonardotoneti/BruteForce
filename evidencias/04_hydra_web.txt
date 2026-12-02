@@ -1,0 +1,9 @@
+Hydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).
+
+Hydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-12-02 18:46:22
+[DATA] max 4 tasks per 1 server, overall 4 tasks, 108 login tries (l:9/p:12), ~27 tries per task
+[DATA] attacking http-post-form://127.0.0.1:5000/login:username=^USER^&password=^PASS^:Username and/or password incorrect.
+[5000][http-post-form] host: 127.0.0.1   login: admin   password: password
+[STATUS] attack finished for 127.0.0.1 (valid pair found)
+1 of 1 target successfully completed, 1 valid password found
+Hydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-12-02 18:46:22

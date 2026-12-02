@@ -1,0 +1,10 @@
+=== Validacao de acesso SMB (svc_scada:P@ssw0rd) ===
+  .                                   D        0  Wed Dec  2 18:46:52 2026
+  ..                                  D        0  Wed Dec  2 18:46:52 2026
+  config_clp_planta.cfg               N       22  Wed Dec  2 18:46:52 2026
+
+		264212084 blocks of size 1024. 31164628 blocks available
+=== Download de arquivo do share ===
+getting file \config_clp_planta.cfg of size 22 as config_clp_planta.cfg (220000.0 KiloBytes/sec) (average inf KiloBytes/sec)
+--- conteudo exfiltrado ---
+config_clp_planta.cfg

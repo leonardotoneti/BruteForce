@@ -1,0 +1,18 @@
+[global]
+   server min protocol = NT1
+   client min protocol = NT1
+   ntlm auth = yes
+   lanman auth = yes
+   workgroup = PLANTA
+   server string = HMI-SRV
+   netbios name = HMI-SRV
+   security = user
+   map to guest = Bad User
+   log file = /home/claude/lab/evidence/_smb_server.log
+   smb ports = 445 139
+   passdb backend = tdbsam
+
+[dados_scada]
+   path = /srv/scada
+   valid users = svc_scada, hmi_operator, eng_backup, msfadmin
+   read only = no

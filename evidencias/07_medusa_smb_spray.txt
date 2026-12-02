@@ -1,0 +1,7 @@
+Medusa v2.2 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+ACCOUNT CHECK: [smbnt] Host: 127.0.0.1 (1 of 1, 0 complete) User: eng_backup (1 of 4, 0 complete) Password: P@ssw0rd (1 of 1 complete)
+ACCOUNT CHECK: [smbnt] Host: 127.0.0.1 (1 of 1, 0 complete) User: hmi_operator (2 of 4, 1 complete) Password: P@ssw0rd (1 of 1 complete)
+ACCOUNT CHECK: [smbnt] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (3 of 4, 2 complete) Password: P@ssw0rd (1 of 1 complete)
+ACCOUNT CHECK: [smbnt] Host: 127.0.0.1 (1 of 1, 0 complete) User: svc_scada (4 of 4, 3 complete) Password: P@ssw0rd (1 of 1 complete)
+ACCOUNT FOUND: [smbnt] Host: 127.0.0.1 User: svc_scada Password: P@ssw0rd [SUCCESS (ADMIN$ - Share Unavailable)]

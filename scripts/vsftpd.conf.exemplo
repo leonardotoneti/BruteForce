@@ -1,0 +1,9 @@
+listen=YES
+listen_address=127.0.0.1
+listen_port=21
+local_enable=YES
+write_enable=NO
+anonymous_enable=NO
+pam_service_name=vsftpd
+seccomp_sandbox=NO
+background=NO
